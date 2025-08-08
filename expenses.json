@@ -1,0 +1,26 @@
+[
+  {
+    "amount": 10.0,
+    "category": "Food",
+    "note": "Vitamins",
+    "date": "2025-08-07"
+  },
+  {
+    "amount": 50.0,
+    "category": "Transport",
+    "note": "Market ",
+    "date": "2025-08-07"
+  },
+  {
+    "amount": 20.0,
+    "category": "Food",
+    "note": "beverage",
+    "date": "2025-08-07"
+  },
+  {
+    "amount": 10.0,
+    "category": "Food",
+    "note": "water",
+    "date": "2025-08-07"
+  }
+]
